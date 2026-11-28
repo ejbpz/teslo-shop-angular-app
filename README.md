@@ -38,4 +38,4 @@ ng serve -o
 This project is licensed under the MIT License.
 See the [`LICENSE`](LICENSE) file for details.
 
-Copyright © 2026 Eduardo José Brenes Pérez.
+Copyright © 2026 ejbpz.
