@@ -1,6 +1,5 @@
 # Teslo Shop
-Teslo Shop is a clothing e-commerce web app built with Angular 19.
-The backend (NestJS API with Dockerized PostgreSQL) is provided [here](https://github.com/Klerith/nest-teslo-shop/tree/complete-backend-paginated).
+Teslo Shop is a clothing e-commerce web app built with Angular 19. The backend (NestJS API with Dockerized PostgreSQL) is available [here](https://github.com/Klerith/nest-teslo-shop/tree/complete-backend-paginated).
 
 ## 🧪 Features
 ✔️ Product catalog with server-side pagination       
@@ -35,4 +34,8 @@ ng serve -o
 - Angular Guards & Interceptors
 
 ## 📜 License
-This project is open-source and available for learning and practice purposes. Feel free to fork, contribute, or explore it!
+
+This project is licensed under the MIT License.
+See the [`LICENSE`](LICENSE) file for details.
+
+Copyright © 2026 Eduardo José Brenes Pérez.
